@@ -1,4 +1,5 @@
 # Word Prediction & Autocomplete Engine
+https://word-prediction-engine.onrender.com/
 
 A modular Python 3.11+ word completion and next-word prediction engine. It uses a frequency-ranked trie for prefix completion, a backoff n-gram model for fast CPU next-word prediction, and a compact optional PyTorch LSTM.
 
