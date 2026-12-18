@@ -1,0 +1,45 @@
+﻿# Virtual environments & packaging
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+dist/
+build/
+
+# Python bytecode & test/lint caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+
+# Model weights, checkpoints & large data files
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.gguf
+*.ckpt
+*.sqlite
+*.db
+data/raw/
+data/processed/
+!data/sample_corpus.txt
+checkpoints/
+runs/
+wandb/
+
+# Environment variables & local secrets
+.env
+.env.*
+!.env.example
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
